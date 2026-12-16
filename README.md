@@ -14,8 +14,8 @@
 - Notes and Cross's journal around the tower tell the story of what happened to him
 - Levels:
   - **The Study**: starting room with a grandfather clock puzzle
-  - **The Clockwork Shaft**: a tall tower shaft with spiral stairs, a gear machine puzzle, a swinging pendulum and steam pistons that shove you off the stairs
-  - **The Lantern Room**: a glass lantern room at the very top with a huge see-through clock face, the moon behind it and the great bell in the middle. Three stage final puzzle, then you ring the bell to escape
+  - **The Clockwork Shaft**: a tall tower shaft with spiral stairs, a gear drive machine against the wall, an open pit full of churning gears in the middle, a swinging pendulum and steam pistons that shove you off the stairs
+  - **The Lantern Room**: a glass lantern room at the very top with a painted star-map ceiling, a turning brass orrery, candle sconces, a huge see-through clock face with the moon behind it and the great bell in the middle. Three stage final puzzle, then you ring the bell to escape
 - Outside the windows there is a whole city at night (lit windows, street lamps, fog) so the tower doesn't feel like it's floating in nothing
 
 ## Current Project Target
@@ -26,7 +26,7 @@
 - 15 minute timer with win and lose screens
 - Main menu, instructions, pause menu, win screen and lose screen
 - Directional light (moonlight) plus point and spot lights inside the rooms
-- Animations made in Unity's Animation window with Animator Controllers: study door (open + locked rattle), pistons, pendulum, wall clock second hand, bell rope, bell ring, moon glyphs, blackout screen
+- Animations made in Unity's Animation window with Animator Controllers: study door (open + locked rattle), grandfather clock case door + pendulum, gear machine start-up and run, pit gears, orrery, pistons, pendulum, wall clock second hand, bell rope, bell ring, moon glyphs, blackout screen
 
 ## Final Project Goals
 
@@ -94,23 +94,24 @@ Both of us test the game and commit to the repo.
 - Read Cross's journal on the desk, he says the clock case opens at the hour he finally leaves
 - Read the train ticket on the desk, it says it departs at **1:45 AM**
 - Go to the grandfather clock and set it to **1:45** (E moves it forward 15 min, Q moves it back)
-- The clock case opens and you get the **Study Key**
+- The clock case door swings open and the **Study Key** drops out
 - Use the key on the study door and go up the stairwell
 
 ### The Clockwork Shaft
 
-- Read the maintenance log on the gear machine: the great wheel has to turn once for every 3 turns of the drive, and the middle gear doesn't matter
+- The gear machine is against the wall on the right as you come in. Its brass plate and the maintenance log pinned to it say the great wheel has to turn once for every 3 turns of the drive, and the middle (idler) gear doesn't matter
 - There are 5 gears around the shaft:
   - 18 tooth gear - on the floor to the left when you walk in
-  - 14 tooth gear - on the floor to the right of the machine
+  - 14 tooth gear - on the floor past the machine, near the pit edge
   - 10 tooth gear - on the bottom part of the stairs
   - 6 tooth gear - about 2/3 of the way up the first loop of stairs
   - 20 tooth gear - near the top of the first loop
-- Put the **6 tooth** gear on the **left** peg (drive)
-- Put **any** gear on the **middle** peg
-- Put the **18 tooth** gear on the **right** peg (great wheel)
+- Put the **6 tooth** gear on the **left** arbor (DRIVE)
+- Put **any** gear on the **middle** arbor (IDLER)
+- Put the **18 tooth** gear on the **right** arbor (GREAT WHEEL)
 - 18 / 6 = 3 so the ratio works
-- Pull the lever, the tower starts up and the belfry hatch opens
+- Pull the lever, the great wheel and the ratio gauge spin up, the tower starts and the belfry hatch opens
+- Don't fall in the pit in the middle, it sends you back to the last checkpoint
 
 ### The Spiral Stairs
 
@@ -131,7 +132,7 @@ Both of us test the game and commit to the repo.
 ## Credits
 
 - City buildings: Kenney City Kit (Commercial) and City Kit (Industrial), CC0 (night window textures edited by us)
-- Door, pistons, clue props, lantern room, bell, weights and stair supports modeled by us in Blender
+- Door, pistons, clue props, gear machine, shaft pit, clock case door, lantern room, ceiling, orrery, bell, weights and stair supports modeled by us in Blender
 - Textures: Poly Haven (CC0), fonts for the paper clues: Special Elite, Homemade Apple, Ultra (Google Fonts, OFL)
 - See `Assets/ThirdParty/CREDITS.txt` for the rest
 

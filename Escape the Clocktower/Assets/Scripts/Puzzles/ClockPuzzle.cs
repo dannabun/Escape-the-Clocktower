@@ -18,6 +18,7 @@ public class ClockPuzzle : Interactable
     public int step = 15;
 
     public GameObject[] revealOnSolve;
+    public Animator caseDoor;        // swings the case door open (ClockCase.controller)
     public string solvedMessage = "The clock chimes and the case springs open. Something clatters to the floor.";
 
     int current;
@@ -93,6 +94,7 @@ public class ClockPuzzle : Interactable
         SFX.Play("chime", transform.position);
         yield return new WaitForSeconds(1.2f);
         SFX.Play("unlock", transform.position);
+        if (caseDoor != null) caseDoor.SetTrigger("Open");
         foreach (var g in revealOnSolve)
             if (g != null) g.SetActive(true);
         HUD.Instance.ShowMessage(solvedMessage, 4f);
