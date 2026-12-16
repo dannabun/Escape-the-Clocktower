@@ -126,7 +126,7 @@ Both of us test the game and commit to the repo.
 - **Stage 1 - the moon clock:** read Cross's page on the stand right next to the hatch you climb out of. "When my shadow touches my name"... the moon shines through the big clock and the hands cast shadows on the floor. One brass floor plate is engraved **J. C.**. Set the big clock to **1:45** (same time as the train) and the minute hand's shadow lands on his initials
 - **Stage 2 - the moon remembers:** three hooks drop down under the bell frame (I, II, III). Every so often the moon lights up three floor plates one after another: **train, then key, then moon**. A chime plays with each plate. If you miss it just wait, it repeats every 12 seconds
 - Five clock weights are lying around the room (train, key, moon, bell, hourglass). Hang **train on I, key on II, moon on III**
-- **Stage 3:** the lashing snaps and the bell rope drops. Pull it and the bell rings early - you win
+- **Stage 3:** the lashing snaps and the bell rope drops. Pull it and the bell rings early - the camera pulls out of the lantern room while the bell tolls and you see the tower against the moon, then the ending screen
 
 </details>
 

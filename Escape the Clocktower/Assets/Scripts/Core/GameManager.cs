@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -19,6 +20,9 @@ public class GameManager : MonoBehaviour
 
     public GameObject winPanel;
     public Text winText;
+    public Text winStats;
+    public GameObject endingCamera;    // flies out of the lantern room while the bell rings (animated)
+    public float endingTime = 10f;
     public GameObject losePanel;
 
     public string menuScene = "MainMenu";
@@ -136,9 +140,22 @@ public class GameManager : MonoBehaviour
         SetPlayerControl(false);
         if (HUD.Instance != null) HUD.Instance.SetPrompt("");
 
-        if (winText != null)
-            winText.text = string.Format(endingText, HUD.FormatClock(Elapsed)) +
-                           "\n\n" + HUD.FormatLeft(timeLeft) + " left before midnight.";
+        StartCoroutine(Ending());
+    }
+
+    IEnumerator Ending()
+    {
+        if (endingCamera != null)
+        {
+            if (HUD.Instance != null) HUD.Instance.HideForEnding();
+            endingCamera.SetActive(true);
+            yield return new WaitForSeconds(endingTime);
+        }
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+
+        if (winText != null) winText.text = string.Format(endingText, HUD.FormatClock(Elapsed));
+        if (winStats != null) winStats.text = "ESCAPED AT " + HUD.FormatClock(Elapsed) + "        " + HUD.FormatLeft(timeLeft).ToUpper() + " TO SPARE";
         if (winPanel != null) winPanel.SetActive(true);
     }
 

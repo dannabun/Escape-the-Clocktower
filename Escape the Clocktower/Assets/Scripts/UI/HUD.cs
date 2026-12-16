@@ -17,6 +17,7 @@ public class HUD : MonoBehaviour
     public Text noteBody;
     public RawImage notePage;          // shows the real page/ticket when the note has a picture
     public Vector2 pageMaxSize = new Vector2(1400, 780);
+    public GameObject[] hideOnEnding;  // timer, crosshair etc. so the ending shot is clean
 
     bool noteOpen;
     Vector2 defaultPanelSize;
@@ -53,6 +54,13 @@ public class HUD : MonoBehaviour
             c.a = Mathf.Clamp01(messageTimer);
             messageText.color = c;
         }
+    }
+
+    public void HideForEnding()
+    {
+        foreach (var g in hideOnEnding)
+            if (g != null) g.SetActive(false);
+        if (noteOpen) CloseNote();
     }
 
     public void SetPrompt(string p)

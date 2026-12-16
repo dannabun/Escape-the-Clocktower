@@ -7,6 +7,8 @@ public class AnimSound : MonoBehaviour
 
     public void PlaySound(string clipName)
     {
-        SFX.Play(clipName, transform.position, volume);
+        // play it where the listener is so it's always heard (the ending camera is far from the player)
+        var ear = FindAnyObjectByType<AudioListener>();
+        SFX.Play(clipName, ear != null ? ear.transform.position : transform.position, volume);
     }
 }
