@@ -119,7 +119,7 @@ Both of us test the game and commit to the repo.
 - Wait for the pendulum to swing away before you walk past
 - Each piston pulls back and vents steam right before it fires, walk past right after it slams and pulls back in. They fire in waves, so time your run
 - If a piston gets you, you fall into the clockwork and wake up at the bottom of the last loop (-20 seconds)
-- The last flight is chained shut. Hop from the stairs onto the turning gear, ride the counterweight up, jump to the second gear, then cross the catwalk and climb the ladder through the hatch into the lantern room. Falling sends you back to the gate
+- The last flight is chained shut. Hop from the stairs onto the turning gear, ride the counterweight up, jump to the second gear, then cross the catwalk and climb the ladder through the hatch into the lantern room. Falling sends you back to the gate. The gears, the counterweight and the hatch are run by the clockwork, so none of it works until the gear machine is fixed
 
 ### The Lantern Room
 
