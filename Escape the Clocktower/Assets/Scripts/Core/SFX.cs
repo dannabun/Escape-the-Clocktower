@@ -20,6 +20,6 @@ public static class SFX
     public static void Play(string name, Vector3 pos, float volume = 1f)
     {
         var clip = Get(name);
-        if (clip != null) AudioSource.PlayClipAtPoint(clip, pos, volume);
+        if (clip != null) AudioSource.PlayClipAtPoint(clip, pos, volume * Settings.Effects);
     }
 }

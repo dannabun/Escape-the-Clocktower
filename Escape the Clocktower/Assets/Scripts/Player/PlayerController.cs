@@ -88,7 +88,7 @@ public class PlayerController : MonoBehaviour
         Vector2 delta = mouse.delta.ReadValue();
         if (delta.sqrMagnitude < 250f * 250f)
         {
-            Vector2 look = delta * lookSensitivity;
+            Vector2 look = delta * lookSensitivity * Settings.Sensitivity;
             transform.Rotate(0f, look.x, 0f);
             pitch = Mathf.Clamp(pitch - look.y, -85f, 85f);
         }
@@ -188,7 +188,7 @@ public class PlayerController : MonoBehaviour
         }
         if (set == null || set.Length == 0) return;
         stepSource.pitch = Random.Range(0.9f, 1.1f);
-        stepSource.PlayOneShot(set[Random.Range(0, set.Length)], footstepVolume);
+        stepSource.PlayOneShot(set[Random.Range(0, set.Length)], footstepVolume * Settings.Effects);
     }
 
     public static void Shake(float amount, float time)

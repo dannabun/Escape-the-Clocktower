@@ -24,16 +24,16 @@
 - Two working puzzles (clock puzzle and gear train puzzle)
 - Moving obstacle (pendulum that knocks you back)
 - 15 minute timer with win and lose screens
-- Main menu, instructions, pause menu, win screen and lose screen
-- Directional light (moonlight) plus point and spot lights inside the rooms
+- Main menu, instructions, settings (volume, mouse sensitivity, fullscreen, handwritten or printed notes), pause menu, win screen and lose screen
+- Directional light (moonlight) plus point and spot lights inside the rooms; the study has a fireplace with a flickering fire light, wall sconces, a chandelier and moonlight coming through the window
 - Animations made in Unity's Animation window with Animator Controllers: study door (open + locked rattle), grandfather clock case door + pendulum, gear machine start-up and run, pit gears, orrery, pistons, pendulum, wall clock second hand, bell rope, bell ring, moon glyphs, blackout screen
 
 ## Final Project Goals
 
 - Build out the lantern room at the top (bell, rope, big clock) as the final room - done
 - More puzzles and more story notes - done (moon shadow clock, glyph memory + weights puzzle)
-- Music and more sound effects
-- More decoration and polish in every room
+- Music and more sound effects - sound effects done (steam, piston slams, machinery, bell, UI clicks, wind and machine ambience)
+- More decoration and polish in every room - study redone (wallpaper, wood panelling, curtains, paintings, fireplace, coffered ceiling)
 - Gameplay video
 
 ## Group Responsibilities

@@ -36,6 +36,8 @@ public class GearTrainPuzzle : MonoBehaviour
             middleSlot.current.locked = true;
             wheelSlot.current.locked = true;
             if (mechanism != null) mechanism.StartMechanism();
+            SFX.Play("mech_start", transform.position, 1f);
+            SFX.Play("iron_grind", transform.position + Vector3.up * 6f, 0.8f);
             HUD.Instance.ShowMessage("The gears bite. The whole tower shudders awake, and far above, the belfry hatch grinds open. Get to the top.", 5f);
             return true;
         }

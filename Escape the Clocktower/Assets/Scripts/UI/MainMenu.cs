@@ -5,6 +5,7 @@ public class MainMenu : MonoBehaviour
 {
     public GameObject mainGroup;
     public GameObject instructionsPanel;
+    public GameObject settingsPanel;
     public string gameScene = "Main";
 
     void Start()
@@ -13,6 +14,13 @@ public class MainMenu : MonoBehaviour
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
         ShowInstructions(false);
+        if (settingsPanel != null) settingsPanel.SetActive(false);
+    }
+
+    public void OpenSettings()
+    {
+        mainGroup.SetActive(false);
+        settingsPanel.SetActive(true);
     }
 
     public void StartGame()

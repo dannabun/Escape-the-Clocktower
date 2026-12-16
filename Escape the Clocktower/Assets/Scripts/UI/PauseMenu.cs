@@ -5,12 +5,14 @@ using UnityEngine.InputSystem;
 public class PauseMenu : MonoBehaviour
 {
     public GameObject pausePanel;
+    public GameObject settingsPanel;
 
     bool paused;
 
     void Start()
     {
         if (pausePanel != null) pausePanel.SetActive(false);
+        if (settingsPanel != null) settingsPanel.SetActive(false);
     }
 
     void Update()
@@ -40,9 +42,16 @@ public class PauseMenu : MonoBehaviour
     {
         paused = false;
         pausePanel.SetActive(false);
+        if (settingsPanel != null) settingsPanel.SetActive(false);
         Time.timeScale = 1f;
         GameManager.Instance.state = GameManager.State.Playing;
         GameManager.Instance.SetPlayerControl(true);
+    }
+
+    public void OpenSettings()
+    {
+        pausePanel.SetActive(false);
+        settingsPanel.SetActive(true);
     }
 
     public void Restart()

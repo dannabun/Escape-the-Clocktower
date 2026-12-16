@@ -27,6 +27,7 @@ public class BellRope : Interactable
         }
         rung = true;
         if (bell != null) bell.SetTrigger("Ring");
+        SFX.Play("bell_toll", transform.position, 1f);
         PlayerController.Shake(0.2f, 2f);
         GameManager.Instance.Win();
     }
