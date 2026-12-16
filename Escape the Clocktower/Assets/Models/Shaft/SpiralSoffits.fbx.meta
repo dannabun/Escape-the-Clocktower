@@ -7,6 +7,16 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: Stair_Brass
+    second: {fileID: 2100000, guid: 2450788cebd93684a88c6a17143564c2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Stair_Iron
+    second: {fileID: 2100000, guid: 136406eabd455894294739a42319abf6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: Stair_Wood
     second: {fileID: 2100000, guid: ee16673fcc097184f810282b997ad4fc, type: 2}
   materials:
@@ -41,7 +51,7 @@ ModelImporter:
     lODScreenPercentages: []
     globalScale: 1
     meshCompression: 0
-    addColliders: 0
+    addColliders: 1
     useSRGBMaterialColor: 1
     sortHierarchyByName: 1
     importPhysicalCameras: 1
