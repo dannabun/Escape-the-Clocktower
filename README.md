@@ -115,15 +115,15 @@ Both of us test the game and commit to the repo.
 
 ### The Spiral Stairs
 
-- Once the clock is running the pendulum starts swinging and the pistons on the last loop start firing
+- Once the clock is running the pendulum starts swinging and 20 telescoping steam pistons along the upper loops start firing. Each one reaches all the way across the stairs
 - Wait for the pendulum to swing away before you walk past
-- Each piston pulls back a little right before it fires, walk past right after it slams and pulls back in
+- Each piston pulls back and vents steam right before it fires, walk past right after it slams and pulls back in. They fire in waves, so time your run
 - If a piston gets you, you fall into the clockwork and wake up at the bottom of the last loop (-20 seconds)
 
 ### The Lantern Room
 
 - **Stage 1 - the moon clock:** read Cross's page on the wall by the stairs. "When my shadow touches my name"... the moon shines through the big clock and the hands cast shadows on the floor. One brass floor plate is engraved **J. C.**. Set the big clock to **1:45** (same time as the train) and the minute hand's shadow lands on his initials
-- **Stage 2 - the moon remembers:** three hooks drop down under the bell frame (I, II, III). Every so often the moon lights up three floor plates one after another: **train, then key, then moon**. If you miss it just wait, it repeats
+- **Stage 2 - the moon remembers:** three hooks drop down under the bell frame (I, II, III). Every so often the moon lights up three floor plates one after another: **train, then key, then moon**. A chime plays with each plate. If you miss it just wait, it repeats every 12 seconds
 - Five clock weights are lying around the room (train, key, moon, bell, hourglass). Hang **train on I, key on II, moon on III**
 - **Stage 3:** the lashing snaps and the bell rope drops. Pull it and the bell rings early - you win
 
