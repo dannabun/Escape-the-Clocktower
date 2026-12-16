@@ -54,6 +54,7 @@ public class PlayerController : MonoBehaviour
     float yVel;
     float bobTimer;
     float stepTimer;
+    float pushTime;
 
     void Awake()
     {
@@ -104,8 +105,9 @@ public class PlayerController : MonoBehaviour
         float speed = sprinting ? sprintSpeed : walkSpeed;
         Vector3 target = (transform.right * input.x + transform.forward * input.y) * speed;
 
-        // ease into the target speed instead of snapping to it
-        horizVel = Vector3.Lerp(horizVel, target, 1f - Mathf.Exp(-acceleration * Time.deltaTime));
+        // ease into the target speed instead of snapping to it (not while a piston is shoving us)
+        if (pushTime > 0f) pushTime -= Time.deltaTime;
+        else horizVel = Vector3.Lerp(horizVel, target, 1f - Mathf.Exp(-acceleration * Time.deltaTime));
 
         Vector3 move = horizVel;
         if (onLadder)
@@ -225,6 +227,15 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    // pistons shove the player. velocity is kept for a moment so you actually go flying
+    public void Push(Vector3 velocity, float time)
+    {
+        horizVel = new Vector3(velocity.x, 0f, velocity.z);
+        yVel = Mathf.Max(yVel, velocity.y);
+        pushTime = time;
+        ground = null;
+    }
+
     // used when the player gets hit and sent back to a checkpoint
     public void Teleport(Vector3 pos, float yaw)
     {
@@ -234,6 +245,7 @@ public class PlayerController : MonoBehaviour
         cc.enabled = true;
         yVel = 0;
         horizVel = Vector3.zero;
+        pushTime = 0;
         ground = null;
     }
 }

@@ -6,6 +6,8 @@ public class GearSlot : Interactable
     public Transform snapPoint;
     public GearPuzzle puzzle;          // room style puzzle (checks when a gear is placed)
     public GearTrainPuzzle train;      // level 2 lever puzzle (checks when the lever is pulled)
+    public string itemWord = "gear";   // "weight" for the lantern room hooks
+    public string emptyText = "Empty peg";
 
     [HideInInspector] public GearPiece current;
 
@@ -17,9 +19,9 @@ public class GearSlot : Interactable
     public override string GetPrompt(PlayerInteract player)
     {
         if (Solved()) return "";
-        if (current != null) return "Take gear";
+        if (current != null) return "Take " + itemWord;
         if (player.inventory.heldGear != null) return "Place " + player.inventory.heldGear.displayName.ToLower();
-        return "Empty peg";
+        return emptyText;
     }
 
     public override void Interact(PlayerInteract player)
@@ -34,7 +36,7 @@ public class GearSlot : Interactable
 
         if (player.inventory.heldGear == null)
         {
-            HUD.Instance.ShowMessage("Looks like a gear goes here.");
+            HUD.Instance.ShowMessage("Looks like a " + itemWord + " goes here.");
             return;
         }
 

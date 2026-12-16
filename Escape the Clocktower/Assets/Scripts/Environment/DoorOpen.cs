@@ -1,14 +1,15 @@
 using System.Collections;
 using UnityEngine;
 
-// Swings a door open around its hinge.
-// Put this on an empty "Hinge" object at the edge of the door, with the door mesh as a child.
+// Opens a door. If an Animator is set it plays the door's "Open" animation (made in the Animation window),
+// otherwise it just swings this object around its hinge.
 public class DoorOpen : MonoBehaviour
 {
     public bool isLocked = true;
     public float openAngle = 90f;
     public float openTime = 1.2f;
     public AudioSource openSound;
+    public Animator animator;   // optional: needs "Open" and "Rattle" triggers
 
     bool isOpen = false;
     public bool IsOpen { get { return isOpen; } }
@@ -35,7 +36,14 @@ public class DoorOpen : MonoBehaviour
         isOpen = true;
         if (openSound != null) openSound.Play();
         else SFX.Play("door_open", transform.position);
-        StartCoroutine(Swing());
+        if (animator != null) animator.SetTrigger("Open");
+        else StartCoroutine(Swing());
+    }
+
+    // little shake when the player tries a locked door
+    public void Rattle()
+    {
+        if (animator != null && !isOpen) animator.SetTrigger("Rattle");
     }
 
     // for puzzles that open the door on their own

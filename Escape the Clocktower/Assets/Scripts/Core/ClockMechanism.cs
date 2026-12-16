@@ -11,6 +11,7 @@ public class ClockMechanism : MonoBehaviour
     public bool startRunning = false;
     public float spinUpTime = 5f;
     public AudioSource runningLoop;   // optional machine hum, fades in with power
+    public Behaviour[] enableOnRun;   // Animators (pistons, pendulum, gears) that start playing when the tower wakes up
 
     bool running;
     public bool IsRunning { get { return running; } }
@@ -21,6 +22,13 @@ public class ClockMechanism : MonoBehaviour
         running = startRunning;
         Power = startRunning ? 1f : 0f;
         if (runningLoop != null) runningLoop.volume = 0f;
+        if (startRunning) EnableRunParts();
+    }
+
+    void EnableRunParts()
+    {
+        foreach (var b in enableOnRun)
+            if (b != null) b.enabled = true;
     }
 
     void OnDestroy()
@@ -32,6 +40,7 @@ public class ClockMechanism : MonoBehaviour
     {
         if (running) return;
         running = true;
+        EnableRunParts();
         StartCoroutine(SpinUp());
     }
 

@@ -7,6 +7,8 @@ public class GearPuzzle : MonoBehaviour
     public DoorOpen door;
     public SpinGear[] spinners;
     public float solvedSpinMultiplier = 4f;
+    public string solvedMessage = "The mechanism grinds to life. A door opens somewhere ahead.";
+    public string wrongMessage = "The gears jam with a horrible screech. Wrong order?";
 
     [HideInInspector] public bool solved;
 
@@ -28,11 +30,11 @@ public class GearPuzzle : MonoBehaviour
             foreach (var s in slots) s.current.locked = true;
             foreach (var g in spinners) g.speed *= solvedSpinMultiplier;
             if (door != null) door.UnlockAndOpen();
-            HUD.Instance.ShowMessage("The mechanism grinds to life. A door opens somewhere ahead.", 4f);
+            HUD.Instance.ShowMessage(solvedMessage, 4f);
         }
         else if (filled == slots.Length)
         {
-            HUD.Instance.ShowMessage("The gears jam with a horrible screech. Wrong order?");
+            HUD.Instance.ShowMessage(wrongMessage);
         }
     }
 }

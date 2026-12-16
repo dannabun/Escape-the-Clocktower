@@ -28,12 +28,14 @@ public class LockedDoor : Interactable
             {
                 SFX.Play("locked", transform.position, 0.6f);
                 HUD.Instance.ShowMessage(lockedMessage);
+                door.Rattle();
             }
         }
         else if (door.isLocked)
         {
             SFX.Play("locked", transform.position, 0.6f);
             HUD.Instance.ShowMessage(lockedMessage);
+            door.Rattle();
         }
         else
         {

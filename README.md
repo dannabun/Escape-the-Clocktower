@@ -14,8 +14,9 @@
 - Notes and Cross's journal around the tower tell the story of what happened to him
 - Levels:
   - **The Study**: starting room with a grandfather clock puzzle
-  - **The Clockwork Shaft**: a tall tower shaft with spiral stairs, a gear machine puzzle and a swinging pendulum
-  - **The Top of the Tower**: the belfry hatch where you ring the bell to escape
+  - **The Clockwork Shaft**: a tall tower shaft with spiral stairs, a gear machine puzzle, a swinging pendulum and steam pistons that shove you off the stairs
+  - **The Lantern Room**: a glass lantern room at the very top with a huge see-through clock face, the moon behind it and the great bell in the middle. Three stage final puzzle, then you ring the bell to escape
+- Outside the windows there is a whole city at night (lit windows, street lamps, fog) so the tower doesn't feel like it's floating in nothing
 
 ## Current Project Target
 
@@ -24,13 +25,13 @@
 - Moving obstacle (pendulum that knocks you back)
 - 15 minute timer with win and lose screens
 - Main menu, instructions, pause menu, win screen and lose screen
-- Directional light plus point and spot lights inside the rooms
-- Door, lever, gear and clock hand animations
+- Directional light (moonlight) plus point and spot lights inside the rooms
+- Animations made in Unity's Animation window with Animator Controllers: study door (open + locked rattle), pistons, pendulum, wall clock second hand, bell rope, bell ring, moon glyphs, blackout screen
 
 ## Final Project Goals
 
-- Build out the belfry at the top (bell, hatch and rope) as the final room
-- More puzzles and more story notes
+- Build out the lantern room at the top (bell, rope, big clock) as the final room - done
+- More puzzles and more story notes - done (moon shadow clock, glyph memory + weights puzzle)
 - Music and more sound effects
 - More decoration and polish in every room
 - Gameplay video
@@ -66,8 +67,8 @@ Both of us test the game and commit to the repo.
 - **Shift** - sprint
 - **Space** - jump
 - **E** - interact (read notes, pick up, open, place gears, pull lever)
-- **Q** - turn the clock hands back (when looking at the grandfather clock)
-- **G** - drop the gear you are holding
+- **Q** - turn the clock hands back (when looking at a clock you can turn)
+- **G** - drop the gear / weight you are holding
 - **F** - flashlight
 - **Esc** - pause
 
@@ -76,7 +77,7 @@ Both of us test the game and commit to the repo.
 - Get out of the tower before the clock hits 12:00 AM
 - Read the notes, they have the hints you need
 - If the timer runs out you lose
-- Getting hit by the pendulum costs 20 seconds and sends you back to the last checkpoint
+- Getting hit by the pendulum or thrown off the stairs by a piston costs 20 seconds and sends you back to the last checkpoint
 
 ### Running it
 
@@ -111,14 +112,28 @@ Both of us test the game and commit to the repo.
 - 18 / 6 = 3 so the ratio works
 - Pull the lever, the tower starts up and the belfry hatch opens
 
-### The Top of the Tower
+### The Spiral Stairs
 
-- Once the clock is running the pendulum starts swinging across the second loop of stairs
-- Wait for it to swing away before you walk past
-- Keep climbing to the very top and ring the bell to escape
-- If you go up before fixing the gears the hatch won't open
+- Once the clock is running the pendulum starts swinging and the pistons on the last loop start firing
+- Wait for the pendulum to swing away before you walk past
+- Each piston pulls back a little right before it fires, walk past right after it slams and pulls back in
+- If a piston gets you, you fall into the clockwork and wake up at the bottom of the last loop (-20 seconds)
+
+### The Lantern Room
+
+- **Stage 1 - the moon clock:** read Cross's page on the wall by the stairs. "When my shadow touches my name"... the moon shines through the big clock and the hands cast shadows on the floor. One brass floor plate is engraved **J. C.**. Set the big clock to **1:45** (same time as the train) and the minute hand's shadow lands on his initials
+- **Stage 2 - the moon remembers:** three hooks drop down under the bell frame (I, II, III). Every so often the moon lights up three floor plates one after another: **train, then key, then moon**. If you miss it just wait, it repeats
+- Five clock weights are lying around the room (train, key, moon, bell, hourglass). Hang **train on I, key on II, moon on III**
+- **Stage 3:** the lashing snaps and the bell rope drops. Pull it and the bell rings early - you win
 
 </details>
+
+## Credits
+
+- City buildings: Kenney City Kit (Commercial) and City Kit (Industrial), CC0 (night window textures edited by us)
+- Door, pistons, clue props, lantern room, bell, weights and stair supports modeled by us in Blender
+- Textures: Poly Haven (CC0), fonts for the paper clues: Special Elite, Homemade Apple, Ultra (Google Fonts, OFL)
+- See `Assets/ThirdParty/CREDITS.txt` for the rest
 
 ## Gameplay Video
 

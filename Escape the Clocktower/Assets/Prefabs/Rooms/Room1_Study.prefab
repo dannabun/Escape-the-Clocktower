@@ -1408,6 +1408,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8583127116089651557}
   - component: {fileID: 1025285312168476325}
+  - component: {fileID: 1865068856}
   m_Layer: 0
   m_Name: WallClock
   m_TagString: Untagged
@@ -1462,7 +1463,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ClockHands
   hourHand: {fileID: 6169195779397518060}
   minuteHand: {fileID: 4858441098323285934}
-  secondHand: {fileID: 6909250958596388686}
+  secondHand: {fileID: 0}
   startHour: 11
   startMinute: 45
   timeScale: 1
@@ -2388,12 +2389,12 @@ Transform:
   m_GameObject: {fileID: 3235309854401235365}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.1736482, z: 0, w: 0.9848078}
-  m_LocalPosition: {x: 1.75, y: 0.75094604, z: 6.95}
-  m_LocalScale: {x: 0.3, y: 0.02, z: 0.4}
+  m_LocalPosition: {x: 1.75, y: 0.741, z: 6.95}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 6295421433330994905}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 20, z: 0}
 --- !u!33 &3499595132085575085
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -2401,7 +2402,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3235309854401235365}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+  m_Mesh: {fileID: 4100470744063018999, guid: b83878dd5849410d88daead0eb12f4f5, type: 3}
 --- !u!65 &5702163622698295199
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -2421,8 +2422,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 0.34, y: 0.03, z: 0.23}
+  m_Center: {x: 0, y: 0.015, z: 0}
 --- !u!23 &5099816066566298161
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -2448,7 +2449,10 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: d4ae546b8926176418b9f799cf021757, type: 2}
+  - {fileID: 2100000, guid: e62606282349407eb3c5fdbd3665cee1, type: 2}
+  - {fileID: 2100000, guid: 00a79baa6fa243ccbc337d66d8edb304, type: 2}
+  - {fileID: 2100000, guid: 96d59f1f63dc4ca8a6da4502256441e4, type: 2}
+  - {fileID: 2100000, guid: 91dfb2f33aad4364e8322a71336533a4, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4855,9 +4859,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7142772459628993959}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: -0.10452837, z: 0, w: 0.9945219}
-  m_LocalPosition: {x: 2.3, y: 0.74494606, z: 6.9}
-  m_LocalScale: {x: 0.2, y: 0.008, z: 0.09}
+  m_LocalRotation: {x: 0, y: -0.1045285, z: 0, w: 0.9945219}
+  m_LocalPosition: {x: 2.3, y: 0.7409, z: 6.9}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 6295421433330994905}
@@ -4869,7 +4873,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7142772459628993959}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+  m_Mesh: {fileID: 2231124091193826694, guid: cd01651969b642b4afa382436d3d61b8, type: 3}
 --- !u!65 &2409885936691179022
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4889,8 +4893,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 1, y: 1, z: 1}
-  m_Center: {x: 0, y: 0, z: 0}
+  m_Size: {x: 0.2, y: 0.012, z: 0.09}
+  m_Center: {x: 0, y: 0.003, z: 0}
 --- !u!23 &4042802516835581552
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -4916,7 +4920,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: d4ae546b8926176418b9f799cf021757, type: 2}
+  - {fileID: 2100000, guid: c6c8f31d365d404391cb21b651c0f88c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -7233,3 +7237,24 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.166, y: 0.464, z: 0.529}
   m_Center: {x: 0, y: 0.232, z: 0}
+--- !u!95 &1865068856
+Animator:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1986850214953645038}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: f0114f4db5a149fa9fcd6b822e9d5020, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

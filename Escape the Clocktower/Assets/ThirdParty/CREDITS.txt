@@ -13,3 +13,9 @@ Kenney (CC0) - https://kenney.nl
 
 Gear Pack by Elegant Crow - https://opengameart.org/content/gear-pack
   (credit not required, given anyway)
+
+Kenney (CC0) - https://kenney.nl
+  City Kit (Commercial) and City Kit (Industrial) - used for the city skyline outside the tower
+
+Fonts (SIL Open Font License) - Google Fonts
+  Special Elite, Homemade Apple, Ultra - printed/handwritten text on the paper clues

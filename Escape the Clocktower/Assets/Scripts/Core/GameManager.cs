@@ -15,6 +15,7 @@ public class GameManager : MonoBehaviour
 
     public PlayerController player;
     public Transform respawnPoint;
+    public Animator hitFx;             // screen blackout animation on the HUD (trigger "Hit")
 
     public GameObject winPanel;
     public Text winText;
@@ -113,6 +114,7 @@ public class GameManager : MonoBehaviour
 
         timeLeft -= penalty;
         if (player != null) SFX.Play("hit", player.transform.position);
+        if (hitFx != null) hitFx.SetTrigger("Hit");
         PlayerController.Shake(0.12f, 0.35f);
 
         if (HUD.Instance != null)

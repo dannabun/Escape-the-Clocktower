@@ -59,7 +59,7 @@ public class GearPiece : Interactable
     public override string GetPrompt(PlayerInteract player)
     {
         if (locked) return "";
-        return slot != null ? "Take gear" : "Pick up " + displayName.ToLower();
+        return slot != null ? "Take " + displayName.ToLower() : "Pick up " + displayName.ToLower();
     }
 
     public override void Interact(PlayerInteract player)
