@@ -40148,13 +40148,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1043513459}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.8571673, z: -0, w: -0.5150381}
-  m_LocalPosition: {x: 11.507, y: 26.62, z: 26.96}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalRotation: {x: 0.0454119, y: 0.8957641, z: 0.0941486, w: -0.4320653}
+  m_LocalPosition: {x: 6.191, y: 27.45, z: 26.849}
+  m_LocalScale: {x: 1.6, y: 1.6, z: 1.6}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 242, z: 0}
+  m_LocalEulerAnglesHint: {x: -12, y: 231.5, z: 0}
 --- !u!95 &1915136166
 Animator:
   serializedVersion: 7
@@ -58870,6 +58870,7 @@ MeshRenderer:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 1640517104}
   - {fileID: 1886984537}
   - {fileID: 1343037412}
   - {fileID: 1552141403}
@@ -177224,7 +177225,7 @@ Transform:
   m_GameObject: {fileID: 1410282133}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.889, y: 27.4, z: 26.631}
+  m_LocalPosition: {x: 5.213, y: 28.5, z: 26.071}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -177241,8 +177242,8 @@ Light:
   serializedVersion: 13
   m_Type: 2
   m_Color: {r: 1, g: 0.75, b: 0.45, a: 1}
-  m_Intensity: 2.2
-  m_Range: 2.6
+  m_Intensity: 1.3
+  m_Range: 3.5
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize2D: {x: 0.5, y: 0.5}
@@ -178312,3 +178313,58 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Checkpoint
   spawnPoint: {fileID: 1365881488}
   enterMessage: "The hatch is shut tight. Its chain runs down into the clockwork, and the clockwork is dead."
+--- !u!1001 &1640517104
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 3030823ed512477b82b2fd94faceb0b8, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.23
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3030823ed512477b82b2fd94faceb0b8, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 26.0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3030823ed512477b82b2fd94faceb0b8, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 26.88
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3030823ed512477b82b2fd94faceb0b8, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.43444525740441703
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3030823ed512477b82b2fd94faceb0b8, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3030823ed512477b82b2fd94faceb0b8, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.9006982393225879
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3030823ed512477b82b2fd94faceb0b8, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3030823ed512477b82b2fd94faceb0b8, type: 3}
+      propertyPath: m_Name
+      value: NoticeEasel
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3030823ed512477b82b2fd94faceb0b8, type: 3}
+--- !u!4 &1509397929 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 3030823ed512477b82b2fd94faceb0b8, type: 3}
+  m_PrefabInstance: {fileID: 1640517104}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1419402685 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 3030823ed512477b82b2fd94faceb0b8, type: 3}
+  m_PrefabInstance: {fileID: 1640517104}
+  m_PrefabAsset: {fileID: 0}
