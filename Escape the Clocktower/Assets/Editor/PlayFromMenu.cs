@@ -1,7 +1,7 @@
 using UnityEditor;
 using UnityEditor.SceneManagement;
 
-// Pressing Play in the editor always starts from the main menu, like the real build.
+// play button always starts from the main menu like the build does
 [InitializeOnLoad]
 public static class PlayFromMenu
 {

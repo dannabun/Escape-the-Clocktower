@@ -1,8 +1,8 @@
 using UnityEngine;
 
-// the piston clips call these with animation events:
-// Hiss = the relief valve blows a jet of steam just before it fires (your warning)
-// Slam = the ram hits the end of its stroke
+// called from animation events on the piston clips
+// Hiss = steam puff right before it fires so the player gets a warning
+// Slam = ram hits the end of its stroke
 public class PistonFX : MonoBehaviour
 {
     public ParticleSystem steam;

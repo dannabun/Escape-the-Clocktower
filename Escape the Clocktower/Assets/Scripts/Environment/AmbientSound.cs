@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// looping background sound (wind, ticking, machinery). follows the ambience volume setting
+// looping background sound (wind, machinery), uses the ambience volume setting
 [RequireComponent(typeof(AudioSource))]
 public class AmbientSound : MonoBehaviour
 {

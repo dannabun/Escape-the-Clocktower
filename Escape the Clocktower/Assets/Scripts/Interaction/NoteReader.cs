@@ -4,8 +4,8 @@ public class NoteReader : Interactable
 {
     public string title = "Note";
     [TextArea(4, 12)] public string body;
-    public Texture page;
-    public Texture printedPage;     // same page typed out, for the printed notes setting    // optional picture of the real thing (ticket, journal pages...) shown instead of the text
+    public Texture page;            // picture of the real thing (ticket, journal pages...) shown instead of the text
+    public Texture printedPage;     // same page typed out, for the printed notes setting
 
     public override void Interact(PlayerInteract player)
     {
