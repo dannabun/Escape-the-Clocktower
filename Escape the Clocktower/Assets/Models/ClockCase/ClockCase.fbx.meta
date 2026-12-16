@@ -7,6 +7,11 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
+      name: GC_WoodInner
+    second: {fileID: 2100000, guid: e10f632beff54d0cbf704678bb77b808, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
       name: vintage_grandfather_clock_01
     second: {fileID: 2100000, guid: fd7a95834d3045aeb2d4bc56a1ef2fd3, type: 2}
   - first:
