@@ -138,5 +138,4 @@ Both of us test the game and commit to the repo.
 - See `Assets/ThirdParty/CREDITS.txt` for the rest
 
 ## Gameplay Video
-
-https://drive.google.com/file/d/17qvkBjwoiEk8J0TfuWNedIILljGULxzO/view?usp=sharing
+https://drive.google.com/file/d/1Hz3I-uQUhRc_6AqqT274gqC3fFuCXJBK/view?usp=sharing
